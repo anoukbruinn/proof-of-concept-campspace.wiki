@@ -1,0 +1,35 @@
+## Briefing 
+
+Wij hebben op maandag 5 juni een briefing gehad met Susan Lau. Hierin hebben wij haar vragen gevraagd zodat wij meer informatie en inzicht kregen voor de opdracht. 
+
+Contact: Susan Lau (backend developer)  
+Projectleader: Susan Lau  ([susan@campspace.com](mailto:susan@campspace.com))
+
+Het team waarmee ik dit project ga doen bestaat uit:
+
+* Michelle Hendriks
+* Suus Harsveld
+* Trisjan Mustamu
+* Anouk Bruin
+
+Wij hebben afgesproken dat ik het contactpersoon ben. Ik heb alle contact met Susan via de email. 
+
+### Userstorie 
+
+De Userstorie (opdracht) die wij hebben gekregen is: Maak een widget voor boekingen op andere websites.
+
+## Debriefing 
+
+Ik heb een debriefing gemaakt voor ons team. Aan de hand van alle gegevens die ik al had en heb gekregen door de briefing. 
+
+[deBriefing campspace engels.docx](https://github.com/anoukbruinn/proof-of-concept-campspace/files/11664222/deBriefing.campspace.engels.docx)
+
+
+[deBriefing campspace Nederlands.docx](https://github.com/anoukbruinn/proof-of-concept-campspace/files/11664226/deBriefing.campspace.Nederlands.docx)
+
+Ik heb deze gemaakt in het Engels en in het Nederlands. Dit heb ik gedaan zodat het makkelijker is voor Susan. In het geval dat ze de debriefing ook nog graag wilt lezen. 
+
+## Ontwikkelomgeving
+
+1. Ik ga het design maken in figma. 
+2. Daarna ga ik in Visual studio code dit design maken aan de hand van .ejs en css. Waar nodig wat javascript. 
