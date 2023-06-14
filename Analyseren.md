@@ -33,3 +33,5 @@ Ik heb deze gemaakt in het Engels en in het Nederlands. Dit heb ik gedaan zodat 
 
 1. Ik ga het design maken in figma. 
 2. Daarna ga ik in Visual studio code dit design maken aan de hand van .ejs en css. Waar nodig wat javascript. 
+
+## Bezoek 
